@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LA ROLL</title>
+
+    <!-- ✅ CONNECT CSS -->
+    <link rel="stylesheet" href="1index.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+<!-- ==================== CSS STYLESHEET ==================== -->
+    
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+
+    <!-- ==================== HTML STRUCTURE ==================== -->
+    
+    <!-- Language Toggle -->
+    <div class="lang-toggle">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <h2>LA ROLL</h2>
+                <p>Bakery & Coffee</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" data-key="nav_home">Home</a></li>
+                <li><a href="#menu" data-key="nav_menu">Menu</a></li>
+                <li><a href="#about" data-key="nav_about">About</a></li>
+                <li><a href="#contact" data-key="nav_contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero / Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>LA ROLL</h1>
+            <div class="tagline">Beyond the rolls, Beyond the expectations</div>
+            <div class="sub" data-key="hero_sub">Bakery & Coffee • Specialty Drinks • Artisan Rolls</div>
+            <a href="#menu" class="btn" data-key="hero_btn">View Menu</a>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <h2 class="section-title" data-key="menu_title">Our Menu</h2>
+        <div class="categories" id="categories"></div>
+        <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title" data-key="about_title">Our Story</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p data-key="about1">La Roll was founded in 2026 with a simple belief: that every roll, every coffee, and every moment should be extraordinary. What started as a small artisan bakery has grown into a beloved destination for those who seek quality, creativity, and warmth.</p>
+                <p data-key="about2">Our name represents more than just our signature rolls — it's about rolling beyond ordinary expectations. We combine traditional baking techniques with innovative flavors, using only the finest ingredients.</p>
+                <h3 data-key="about_unique">✨ What Makes Us Unique?</h3>
+                <p data-key="about3">• Handcrafted specialty rolls with unique flavor profiles<br>• Premium coffee sourced from ethical farms<br>• Signature V60 and infusion coffee experiences<br>• Warm, inviting atmosphere where every guest feels like family</p>
+                <p data-key="about4"><strong>Established: 2026</strong> — Born from passion, raised on quality.</p>
+            </div>
+            <div class="about-img" style="background-image: url('https://img.freepik.com/premium-photo/cinnamon-rolls_1206574-3081.jpg?w=800'); background-size: cover; background-position: center;">
+                <div style="background: rgba(0,0,0,0.4); padding: 2rem; border-radius: 24px; width: 100%;">"It's hot Just Like You"</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title" data-key="contact_title">Get In Touch</h2>
+        <div class="contact-grid">
+            <div class="contact-card">
+                <i class="fas fa-phone-alt"></i>
+                <h3 data-key="contact_phone">Phone</h3>
+                <a href="tel:+966512345678">+966 51 234 5678</a>
+            </div>
+            <div class="contact-card">
+                <i class="fab fa-instagram"></i>
+                <h3>Instagram</h3>
+                <a href="https://instagram.com/la_roll_cafe" target="_blank">@la_roll_cafe</a>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3 data-key="contact_location">Location</h3>
+                <p>Downtown District, Riyadh, Saudi Arabia</p>
+                <div class="map-placeholder">
+                    <a href="https://maps.google.com/?q=Riyadh+Saudi+Arabia" target="_blank" style="color: var(--accent);">📌 Open in Google Maps →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 LA ROLL | Bakery & Coffee — Beyond the rolls, Beyond the expectations</p>
+        <p style="margin-top: 10px; font-size: 0.8rem;">It's Worth Just Live You • Be careful</p>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+<!-- ✅ CONNECT JS -->
+<script src="2index.js"></script>
+
+</body>
+</html>
